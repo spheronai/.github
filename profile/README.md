@@ -1,78 +1,53 @@
-# 🌐 Spheron Foundation
+# 🌐 Spheron
 
-Welcome to the official GitHub organization of the **Spheron Foundation** — an open infrastructure protocol for a compute and GPU-native world.
+Welcome to the official GitHub organization of **Spheron** — a global GPU marketplace and procurement platform for AI teams.
 
----
+## 🚀 What We Do
 
-## 🚀 Mission
+Spheron is a global GPU marketplace and procurement platform helping AI startups and enterprises access cost-effective, production-ready GPUs without long-term cloud lock-ins or enterprise pricing overhead.
 
-Spheron Network is building the world’s largest **community-powered data center** by turning idle gaming rigs, home desktops, and everyday machines into income-generating compute nodes.
+We aggregate GPU capacity from multiple data centers and cloud providers worldwide, allowing customers to source high-end GPUs (H100, H200, B200, A100, etc.) at 40–60% lower cost compared to traditional hyperscalers like AWS, Azure, and GCP.
 
-In a world increasingly driven by AI, ML, and digital workloads, Spheron empowers everyday users to contribute compute and earn—transforming underutilized devices into globally accessible infrastructure.
+Spheron acts as a GPU sourcing and infrastructure partner, handling vendor discovery, pricing negotiation, cluster setup, and scaling — so AI teams can focus on building models instead of spending weeks sourcing compute.
 
----
+## 💡 Why Spheron
 
-## 🌍 Vision
+- **40–60% cost savings** — H100 at ~$1.33/hr vs $7/hr on AWS/Azure
+- **End-to-end GPU sourcing** — We handle vendor discovery, pricing negotiation, and cluster setup for you
+- **Enterprise-grade GPUs** — B300, B200, H200, H100, GH200, A100, L40S, RTX 5090, RTX 4090, and more
+- **No lock-in** — Flexible billing, no long-term contracts, cancel anytime
+- **Unified billing** — Access multiple data center providers under one account
+- **Production-ready** — Dedicated IP, root SSH, NVMe SSD storage, and high-speed networking included
+- **99.9% GPU on-demand SLA** and **Reserved Cluster procurement at 99.5% SLA**
 
-Spheron envisions a world where access to high-performance compute is democratized—no longer locked behind cloud monopolies or capital-intensive setups.
+## 🔧 Get Started
 
-By unlocking underutilized consumer GPUs and devices, Spheron enables:
-- Anyone to become a node operator and monetize their hardware
-- Developers to deploy AI workloads, inference tasks, and decentralized storage effortlessly
-- A protocol-native compute marketplace governed by its contributors, not corporations
+- **[Spheron AI Platform](https://spheron.network)** — Source and rent GPU instances with a few clicks
+- **[Documentation](https://docs.spheron.network)** — Guides for getting started, instance management, and more
+- **[API Reference](https://docs.spheron.network/api-reference)** — Automate GPU procurement and deployments programmatically
 
-With a permissionless stack built on [Base](https://base.org), Spheron is already powering **43,000+ nodes** and **7,000+ GPUs** across **170+ regions**.
+### Use Cases
 
----
+Spheron is built for GPU-intensive AI workloads:
 
-## 🧱 Core Protocol
+- AI model training & fine-tuning
+- LLM inference & serving
+- ML experimentation & research
+- Rendering & simulation
+- Data processing at scale
 
-Explore the tools and documentation to interact with the Spheron Protocol:
-  
-- **[Fizz Node](https://docs.spheron.network/fizz)**  
-  Lightweight clients for gaming PCs and laptops contributing compute to the network.
+## 📚 Resources & Community
 
-- **[Provider Node](https://docs.spheron.network/providers)**  
-  Higher-performance nodes designed for heavier workloads and regional compute hubs.
-  
-- **[Spheron Console](https://console.spheron.network)**  
-  Web-based dashboard for deploying, monitoring, and managing workloads.
-
-- **[Protocol CLI](https://docs.spheron.network/rent-gpu/protocol-cli)**  
-  Command-line interface to deploy containers, manage nodes, and interact with the protocol.
-
-- **[Protocol SDK](https://docs.spheron.network/protocol-sdk)**  
-  SDK for programmatic access to the Spheron protocol.
-
-- **[Spheron AI](https://spheron.ai)**  
-  Rent GPU VMs from different compliant providers with just a click.
+- 📖 **[LinkedIn](https://www.linkedin.com/company/spheron-ai/)** — Developer and user documentation
+- 💬 **[Discord](https://discord.gg/spheron)** — Get help and connect with the community
+- 📣 **[X (Twitter)](https://x.com/spheronai)** — Latest updates and announcements
+- 🌐 **[Website](https://spheron.network)** — Learn more and get started
+- 🧩 **[Blog](https://spheron.network/blog)** — Engineering insights, product updates, and deep dives into GPU infrastructure
 
 ---
 
-## 🌐 Ecosystem Products
-
-A growing ecosystem of apps, experiments, and platforms powered by Spheron's infrastructure:
-
-- **[Supernoderz](https://supernoderz.com)**  
-  Simplified node onboarding and deployment experience for community contributors.
-
-- **[SkynetXBT](https://skynetxbt.ai)**  
-  Decentralized AI workload orchestration and automated compute matching platform.
-
-- **[Klippy AI](https://klippyai.com)**  
-  AI-powered anime video generation tool leveraging GPU inference across Spheron nodes.
+Spheron — affordable, accessible, borderless GPU compute. Focus on building AI, not sourcing infrastructure.
 
 ---
 
-## 📚 Documentation & Community
-
-- 📖 [Spheron Docs](https://docs.spheron.network) — Complete developer and operator documentation  
-- 💬 [Join our Discord](https://sphn.wiki/discord) — Get help, contribute, and engage with the community  
-- 📣 [Follow us on X](https://sphn.wiki/x) — Stay updated with the latest news  
-- 🌐 [Visit our Website](https://spheron.network)
-
----
-
-Spheron is not a product — it’s a permissionless protocol, powered by people.  
-Your machine is no longer idle.  
-It’s part of a global, decentralized supercomputer.
+<sub><i>Note: Spheron's earlier protocol-based infrastructure (Fizz Node, Provider Node, Protocol CLI, SDK, and related ecosystem products) is no longer actively maintained. We are gradually phasing out protocol operations to focus entirely on enterprise GPU procurement and aggregation.</i></sub>
