@@ -38,7 +38,6 @@ Spheron is built for GPU-intensive AI workloads:
 ## 📚 Resources & Community
 
 - 📖 **[LinkedIn](https://www.linkedin.com/company/spheron/)**: company news and updates
-- 💬 **[Discord](https://discord.gg/spheron)**: get help and connect with the community
 - 📣 **[X (Twitter)](https://x.com/spheroncloud)**: latest updates and announcements
 - 🌐 **[Website](https://www.spheron.network)**: learn more and get started
 - 🧩 **[Blog](https://www.spheron.network/blog/)**: engineering insights, product updates and deep dives into GPU infrastructure
