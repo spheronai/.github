@@ -22,8 +22,8 @@ For larger jobs, Spheron also sources reserved clusters: we handle provider disc
 ## 🔧 Get Started
 
 - **[Spheron](https://www.spheron.network)**: rent GPU instances in a few clicks
-- **[Documentation](https://docs.spheron.ai)**: guides for getting started, instance management and more
-- **[API Reference](https://docs.spheron.ai/api-reference)**: automate GPU provisioning and deployments
+- **[Documentation](https://docs.spheron.network)**: guides for getting started, instance management and more
+- **[API Reference](https://docs.spheron.network/api-reference)**: automate GPU provisioning and deployments
 
 ### Use Cases
 
