@@ -23,8 +23,8 @@ Spheron acts as a GPU sourcing and infrastructure partner, handling vendor disco
 ## 🔧 Get Started
 
 - **[Spheron AI Platform](https://spheron.network)** — Source and rent GPU instances with a few clicks
-- **[Documentation](https://docs.spheron.network)** — Guides for getting started, instance management, and more
-- **[API Reference](https://docs.spheron.network/api-reference)** — Automate GPU procurement and deployments programmatically
+- **[Documentation](https://docs.spheron.ai)** — Guides for getting started, instance management, and more
+- **[API Reference](https://docs.spheron.ai/api-reference)** — Automate GPU procurement and deployments programmatically
 
 ### Use Cases
 
@@ -38,9 +38,9 @@ Spheron is built for GPU-intensive AI workloads:
 
 ## 📚 Resources & Community
 
-- 📖 **[LinkedIn](https://www.linkedin.com/company/spheron-ai/)** — Developer and user documentation
+- 📖 **[LinkedIn](https://www.linkedin.com/company/spheron/)** — Company news and updates
 - 💬 **[Discord](https://discord.gg/spheron)** — Get help and connect with the community
-- 📣 **[X (Twitter)](https://x.com/spheronai)** — Latest updates and announcements
+- 📣 **[X (Twitter)](https://x.com/spheroncloud)** — Latest updates and announcements
 - 🌐 **[Website](https://spheron.network)** — Learn more and get started
 - 🧩 **[Blog](https://spheron.network/blog)** — Engineering insights, product updates, and deep dives into GPU infrastructure
 
@@ -48,6 +48,3 @@ Spheron is built for GPU-intensive AI workloads:
 
 Spheron — affordable, accessible, borderless GPU compute. Focus on building AI, not sourcing infrastructure.
 
----
-
-<sub><i>Note: Spheron's earlier protocol-based infrastructure (Fizz Node, Provider Node, Protocol CLI, SDK, and related ecosystem products) is no longer actively maintained. We are gradually phasing out protocol operations to focus entirely on enterprise GPU procurement and aggregation.</i></sub>
